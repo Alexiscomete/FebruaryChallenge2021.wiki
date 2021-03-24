@@ -14,4 +14,6 @@ MainApp start with 2 different ways.
 
 ## Commands
 
-MainApp has a lot of commands
+MainApp has a lot of commands :octocat: :
+* `ef` : start a new MainApp :
+* `help` : the help message
