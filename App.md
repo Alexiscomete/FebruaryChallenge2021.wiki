@@ -12,4 +12,4 @@ But MainApp start also when the program start
 
 To stop an app, use the command "stop"
 
-## Exemple
+## Example
