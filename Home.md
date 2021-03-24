@@ -1,4 +1,5 @@
 Welcome to the FebruaryChallenge2021 wiki!
+Wiki in french : https://github.com/Alexiscomete/FebruaryChallenge2021/wiki/Accueil
 
 # What is FebruaryChallenge2021?
 
