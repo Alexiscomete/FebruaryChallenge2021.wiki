@@ -17,3 +17,4 @@ MainApp start with 2 different ways.
 MainApp has a lot of commands :octocat: :
 * `ef` : start a new MainApp :
 * `help` : the help message
+* `fe` : open an app to read a file
